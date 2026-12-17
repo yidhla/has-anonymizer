@@ -1,0 +1,26 @@
+# local / runtime
+node_modules/
+*.log
+*.tmp
+*.bak-*
+.tmp-*/
+.venv/
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# plugin runtime state (mappings are sensitive assets)
+storages/
+*.mapping.json
+state/
+
+# legacy, not part of the published package
+has_text_custom_legacy.py
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "has-anonymizer",
+    "description": "DeepSeek Harness plugin form of the official has-anonymizer skill (v1.0.3): layered context anonymization enabled for all models by default, with HaS semantic tags, local restoration and fail-open robustness.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "has-anonymizer",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "HaS (Hide and Seek) on-device text anonymization for DeepSeek Harness: plugin form of the official has-anonymizer skill with layered context masking, fail-open robustness and local restoration.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "has_text.py",
+    "has_text_official",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CREDITS.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yidhla/has-anonymizer.git"
+  },
+  "homepage": "https://github.com/yidhla/has-anonymizer#readme",
+  "bugs": {
+    "url": "https://github.com/yidhla/has-anonymizer/issues"
+  }
+}

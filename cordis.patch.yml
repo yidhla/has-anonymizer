@@ -1,0 +1,4 @@
+- insert:
+    - id: has-anonymizer
+      name: has-anonymizer
+      config: {}

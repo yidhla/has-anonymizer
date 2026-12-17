@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "has-anonymizer",
+    "description": "官方 has-anonymizer 技能（v1.0.3）的 DSH 插件版：默认对所有模型生效的全层上下文脱敏，脱敏前替换为 HaS 语义标签，输出与工具参数在本地还原，失败时 fail-open 并通知模型。",
+    "detail": "docs/DETAIL.md"
+  }
+}
